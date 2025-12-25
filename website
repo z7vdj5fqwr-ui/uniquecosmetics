@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>UniqueCosmetics | Spartanburg SC</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fff;
+  color: #222;
+}
+
+header {
+  background: #000;
+  color: #ff4fa3;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 42px;
+}
+
+header p {
+  color: #fff;
+  font-size: 18px;
+}
+
+.btn {
+  background: #ff4fa3;
+  color: #000;
+  padding: 14px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+section {
+  padding: 45px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  color: #ff4fa3;
+}
+
+.services {
+  background: #f8f8f8;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.price {
+  font-weight: bold;
+}
+
+.policies {
+  background: #000;
+  color: #fff;
+}
+
+.policies ul {
+  max-width: 700px;
+  margin: auto;
+}
+
+footer {
+  background: #000;
+  color: #ff4fa3;
+  text-align: center;
+  padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>UniqueCosmetics</h1>
+  <p>Pink • Black • Clean Braids</p>
+  <a class="btn" href="https://www.styleseat.com/">Book on StyleSeat</a>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p style="text-align:center;">
+    UniqueCosmetics provides professional braiding services in Spartanburg, SC.
+    Clean parts, neat styles, and quality results every appointment.
+  </p>
+</section>
+
+<section class="services">
+  <h2>Services & Pricing</h2>
+
+  <div class="service-grid">
+    <div class="card"><h3>Small Knotless Braids</h3><p class="price">$185</p><p>9 Hours</p></div>
+    <div class="card"><h3>Medium Knotless Braids</h3><p class="price">$165</p><p>7 Hours</p></div>
+    <div class="card"><h3>Large Knotless Braids</h3><p class="price">$100</p><p>5 Hours</p></div>
+    <div class="card"><h3>Men’s Braids</h3><p class="price">Price Varies</p><p>2 Hour Minimum</p></div>
+    <div class="card"><h3>Stitch Braids</h3><p class="price">Price Varies</p><p>4 Hour Minimum</p></div>
+    <div class="card"><h3>Ponytails</h3><p class="price">$35</p><p>1 Hour 30 Minutes</p></div>
+    <div class="card"><h3>Retwist</h3><p class="price">$45</p><p>Time Varies</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Deposit</h2>
+  <p style="text-align:center;">
+    A <strong>$5 non-refundable deposit</strong> is required to secure your appointment.
+    Deposit goes toward your total.
+  </p>
+</section>
+
+<section class="policies">
+  <h2>Policies</h2>
+  <ul>
+    <li>$5 non-refundable
